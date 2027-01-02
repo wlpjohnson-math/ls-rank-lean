@@ -11,9 +11,10 @@ project:
     irreducible, twist-minimal representations R, R' of the Weil group of dimension n, with
     equal determinants and depth M - 1/n, whose epsilon factors agree for all irreducible twists
     of dimension at most n-2 and depth below M, and are separated at s = 1/2 by a character
-    twist of depth M (Theorem A); and pairs at depth 1 - 1/n (and 2/n for odd n) that agree for
-    twists of dimension at most n/2 and depth at most c times their depth, for every c < n/(n-1)
-    (Corollary B). CONDITIONAL on four hypothesis packages, which are explicit arguments of
+    twist of depth M (Theorem A); and, for d = 1 - 1/n (and also d = 2/n when n is odd) and every
+    c < n/(n-1), non-isomorphic irreducible representations R, R' of dimension n with equal
+    determinants and depth(R) = d whose epsilon factors agree for all irreducible twists of
+    dimension at most n/2 and depth at most c * depth(R) = c * d (Corollary B). CONDITIONAL on four hypothesis packages, which are explicit arguments of
     every theorem (never axioms): WeilGroupData (the Weil groups W_F with upper filtration,
     Frobenius degree and the subgroups W_K; Tate 1979, Serre Local Fields IV), Reciprocity
     (local reciprocity with Proposition 2.2(i)-(iv); Tate 1979, Serre XV), DeligneLanglands (local constants
@@ -26,6 +27,12 @@ project:
   license: "Apache-2.0"
   responsible_maintainers:
     - "William Johnson"
+
+repository:
+  role: "thin-wrapper"
+  substantive_formalization:
+    id: "wlpjohnson-math/weil-converse-lean"
+    revision: "57e05c7f00d81894cf423f045f351744f799a264"
 
 classification:
   arxiv: ["math.NT", "math.RT"]
